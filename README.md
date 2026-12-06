@@ -1,6 +1,4 @@
-
 <div align="center">
-
 
 # Hi, I'm Mariam Amin 👋
 
@@ -31,9 +29,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart,flutter" />
+<img src="https://skillicons.dev/icons?i=python,cpp,dart,flutter,pytorch,tensorflow" />
 
-<img src="https://skillicons.dev/icons?i=pytorch,fastapi,flask,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=sklearn,fastapi,docker,git,github,aws" />
 
 <img src="https://skillicons.dev/icons?i=redis,mongodb,postgres,linux,vscode,figma" />
 
@@ -48,6 +46,7 @@
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama"/>
 <img src="https://img.shields.io/badge/RAG-8A63D2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge"/>
 </p>
 
 ---
